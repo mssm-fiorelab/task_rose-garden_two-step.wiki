@@ -2,7 +2,7 @@
 
 This guide explains how the game code works and how to make code modifications. 
 
-Link to Codebase: https://github.com/emberlzhang/task_rose-garden_two-step
+Link to Codebase: https://github.com/Center-for-Computational-Psychiatry/task_rose-garden_two-step
 
 Link to Task: https://rose-garden-two-step.vercel.app/
 
